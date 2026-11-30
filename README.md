@@ -12,7 +12,9 @@
 <!-- <img align="right" height="150" src="https://imgflip.com/gif/a3c8jr"  /> -->
 
 ###
-
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" height="60" alt="Claude.ai logo"  />
+</div>
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
