@@ -13,8 +13,15 @@
 
 ###
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" height="60" alt="Claude.ai logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" height="60" alt="Claude logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/antigravity/antigravity-original.svg" height="60" alt="Antigravity logo"  />
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/google-gemini-icon.png" height="60" alt="Gemini logo"  />  
+  <img src="https://opencode.ai/brand/files/opencode-logo-dark.svg" height="60" alt="Opencode logo"  />
+
 </div>
+
+<br />
+
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
@@ -33,6 +40,9 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
   <img width="12" />
 </div>
+
+<br />
+
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="c++ logo"  />
   <img width="12" />
@@ -52,7 +62,8 @@
   <img width="12" />
   <img src="https://hono.dev/images/logo.svg" height="30" alt="hono logo"  />
 </div>
-###
+
+<br />
 
 <div align="center">
   <a href="https://www.instagram.com/zeroneroiv/"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" /></a>
@@ -61,9 +72,7 @@
   <a href="https://www.linkedin.com/in/alameensabbah/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" /></a>
 </div>
 
-###
-
-<br clear="both">
+<br />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ZeroNeroIV/ZeroNeroIV/output/snake.svg" alt="Snake animation" />
